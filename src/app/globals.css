@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0b1117;
+  color: #f1f5f9;
+}
+
+.dev-grid-bg {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(220, 38, 38, 0.14), transparent 36%),
+    radial-gradient(circle at 84% 18%, rgba(16, 185, 129, 0.14), transparent 38%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+}
+
+.airmail-border {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #991b1b 0px,
+    #991b1b 12px,
+    #fffaf0 12px,
+    #fffaf0 22px,
+    #166534 22px,
+    #166534 34px,
+    #fffaf0 34px,
+    #fffaf0 44px
+  );
+}
+
+.postcard-stamp-shell {
+  filter: drop-shadow(0 8px 18px rgba(120, 53, 15, 0.14))
+    drop-shadow(0 2px 4px rgba(120, 53, 15, 0.08));
+}
+
+.postcard-stamp {
+  padding: 12px;
+  background:
+    linear-gradient(#fffaf0, #fffaf0) content-box,
+    radial-gradient(circle at 8px 8px, transparent 5px, #fffaf0 5.5px) -8px -8px /
+      16px 16px round;
+}
+
+.stamp-perforated {
+  padding: 5px;
+  background:
+    linear-gradient(#fef2f2, #fef2f2) content-box,
+    radial-gradient(circle at 4px 4px, transparent 2.5px, #fef2f2 3px) -4px -4px /
+      8px 8px round;
+  filter: drop-shadow(0 1px 2px rgba(127, 29, 29, 0.15));
+}
